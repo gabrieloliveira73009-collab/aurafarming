@@ -1,0 +1,22 @@
+{
+  "name": "AuraFarming",
+  "short_name": "AuraFarming",
+  "description": "Treinos inteligentes, nutri\u00e7\u00e3o e progresso \u2014 Fitness Tech by Black Forge.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#ffffff",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

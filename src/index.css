@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles for AuraFarming (black & white shiny) */
+:root{
+  --neon: #ffffff;
+  --accent: #e6e6e6;
+  --bg1: #000000;
+  --bg2: #070707;
+  --panel: #0b0b0b;
+}
+
+html,body,#root{height:100%}
+body{
+  background: linear-gradient(180deg,var(--bg1),var(--bg2));
+  color:var(--accent);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+.app { max-width:420px; margin:18px auto; padding-bottom:88px; }
+.card { background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-radius:14px; border:1px solid rgba(255,255,255,0.03); padding:12px; box-shadow:0 10px 30px rgba(0,0,0,0.6); }
+.badge { width:44px; height:44px; border-radius:10px; display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg,#111,#333); color:var(--neon); font-weight:700; }
+.muted { color:#9aa3ad; font-size:13px; }
+.nav { position:fixed; left:50%; transform:translateX(-50%); bottom:14px; width:100%; max-width:420px; display:flex; gap:8px; padding:6px; }
+.nav-btn { flex:1; background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-radius:12px; padding:10px; text-align:center; color:#9aa3ad; cursor:pointer; border:1px solid rgba(255,255,255,0.02); }
+.nav-btn.active{ color:var(--neon); box-shadow:0 6px 20px rgba(255,255,255,0.04); }
+.progress-bar { height:10px; background:rgba(255,255,255,0.03); border-radius:10px; overflow:hidden; }
+.progress-fill { height:100%; background:linear-gradient(90deg,var(--neon),var(--accent)); width:0%; }
